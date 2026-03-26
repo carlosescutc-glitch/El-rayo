@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="EL RAYO - Taller mecánico de confianza en CDMX. Más de 15 años de experiencia en reparación, mantenimiento y hojalatería. Venta de autos seminuevos y motos.">
+    <title>EL RAYO | Taller Mecánico en CDMX</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- CSS Custom -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#inicio" class="logo">
+                <i class="fa-solid fa-bolt logo-icon"></i>
+                EL RAYO
+            </a>
+            
+            <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <ul class="nav-links">
+                <li><a href="#inicio" class="nav-link">Inicio</a></li>
+                <li><a href="#servicios" class="nav-link">Servicios</a></li>
+                <li><a href="#productos" class="nav-link">Vehículos</a></li>
+                <li><a href="#nosotros" class="nav-link">Nosotros</a></li>
+                <li><a href="#contacto" class="nav-link btn-contacto">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="inicio" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content fade-in-up">
+            <span class="badge">CDMX</span>
+            <h1>Tu taller de confianza en <span class="highlight-red">CDMX</span></h1>
+            <p>Más de 15 años brindando soluciones automotrices rápidas, honestas y de alta calidad.</p>
+            <div class="hero-buttons">
+                <a href="https://wa.me/525500000000?text=Hola,%20me%20interesa%20agendar%20una%20cita%20en%20el%20taller." target="_blank" class="btn btn-primary pulse-animation">
+                    <i class="fa-brands fa-whatsapp"></i> Agendar Cita
+                </a>
+                <a href="#productos" class="btn btn-secondary">
+                    <i class="fa-solid fa-car"></i> Ver Autos
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Servicios -->
+        <section id="servicios" class="section bg-light">
+            <div class="container section-header">
+                <h2>Nuestros <span class="highlight-red">Servicios</span></h2>
+                <div class="separator"></div>
+                <p>Mantenemos tu vehículo en perfectas condiciones con nuestro equipo de expertos.</p>
+            </div>
+            <div class="container grid-4 scroll-anim">
+                <!-- Servicio 1 -->
+                <div class="card service-card">
+                    <div class="icon-wrapper">
+                        <i class="fa-solid fa-engine"></i>
+                    </div>
+                    <h3>Reparación de Motor</h3>
+                    <p>Diagnóstico preciso y ajuste completo de motor para todas las marcas. Devolvemos la potencia a tu vehículo.</p>
+                </div>
+                <!-- Servicio 2 -->
+                <div class="card service-card">
+                    <div class="icon-wrapper">
+                        <i class="fa-solid fa-spray-can-sparkles"></i>
+                    </div>
+                    <h3>Hojalatería y Pintura</h3>
+                    <p>Reparación de golpes, abolladuras y pintura profesional en horno. Tu auto quedará como nuevo.</p>
+                </div>
+                <!-- Servicio 3 -->
+                <div class="card service-card">
+                    <div class="icon-wrapper">
+                        <i class="fa-solid fa-oil-can"></i>
+                    </div>
+                    <h3>Mantenimiento General</h3>
+                    <p>Afinación, cambio de aceite, revisión de frenos y suspensión. Previene fallas y alarga la vida útil de tu auto.</p>
+                </div>
+                <!-- Servicio 4 -->
+                <div class="card service-card">
+                    <div class="icon-wrapper">
+                        <i class="fa-solid fa-laptop-medical"></i>
+                    </div>
+                    <h3>Diagnóstico Automotriz</h3>
+                    <p>Escaneo por computadora para detectar fallas electrónicas exactas y borrar códigos de error rápidamente.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Productos (Autos y Motos) -->
+        <section id="productos" class="section">
+            <div class="container section-header">
+                <h2>Vehículos <span class="highlight-red">Disponibles</span></h2>
+                <div class="separator"></div>
+                <p>Encuentra autos seminuevos garantizados y motocicletas al mejor precio.</p>
+            </div>
+            
+            <div class="container">
+                <!-- Tabs/Categorías simples -->
+                <h3 class="category-title"><i class="fa-solid fa-car-side"></i> Autos Seminuevos</h3>
+                <div class="grid-3 scroll-anim">
+                    <!-- Producto 1 -->
+                    <div class="card product-card">
+                        <div class="product-img">
+                            <img src="https://images.unsplash.com/photo-1542362567-b07e54358753?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Auto Sedán Seminuevo">
+                            <span class="tag">Garantizado</span>
+                        </div>
+                        <div class="product-info">
+                            <h4>Sedán Deportivo 2019</h4>
+                            <p class="features">Automático | 65,000 km | Único dueño</p>
+                            <p class="price">$245,000 MXN</p>
+                            <a href="https://wa.me/525500000000?text=Hola,%20busco%20información%20del%20Sedán%20Deportivo%202019" target="_blank" class="btn btn-outline-primary btn-block">
+                                <i class="fa-brands fa-whatsapp"></i> Me interesa
+                            </a>
+                        </div>
+                    </div>
+                    <!-- Producto 2 -->
+                    <div class="card product-card">
+                        <div class="product-img">
+                            <img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="SUV Familiar Seminueva">
+                        </div>
+                        <div class="product-info">
+                            <h4>SUV Familiar 2021</h4>
+                            <p class="features">Manual | 30,000 km | Excelentes condiciones</p>
+                            <p class="price">$380,000 MXN</p>
+                            <a href="https://wa.me/525500000000?text=Hola,%20busco%20información%20de%20la%20SUV%20Familiar%202021" target="_blank" class="btn btn-outline-primary btn-block">
+                                <i class="fa-brands fa-whatsapp"></i> Me interesa
+                            </a>
+                        </div>
+                    </div>
+                    <!-- Producto 3 -->
+                    <div class="card product-card">
+                        <div class="product-img">
+                            <img src="https://images.unsplash.com/photo-1583121274602-3c48ba42f3dd?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Auto Compacto Seminuevo">
+                            <span class="tag">Oportunidad</span>
+                        </div>
+                        <div class="product-info">
+                            <h4>Hatchback Compacto 2018</h4>
+                            <p class="features">Manual | 80,000 km | Económico</p>
+                            <p class="price">$150,000 MXN</p>
+                            <a href="https://wa.me/525500000000?text=Hola,%20busco%20información%20del%20Hatchback%20Compacto%202018" target="_blank" class="btn btn-outline-primary btn-block">
+                                <i class="fa-brands fa-whatsapp"></i> Me interesa
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="spacer"></div>
+
+                <h3 class="category-title mt-4"><i class="fa-solid fa-motorcycle"></i> Motocicletas</h3>
+                <div class="grid-3 scroll-anim">
+                    <!-- Moto 1 -->
+                    <div class="card product-card">
+                        <div class="product-img">
+                            <img src="https://images.unsplash.com/photo-1558981403-c5f9899a28bc?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Motocicleta Urbana">
+                        </div>
+                        <div class="product-info">
+                            <h4>Moto Urbana 250cc</h4>
+                            <p class="features">Modelo 2023 | 0 km | Práctica en ciudad</p>
+                            <p class="price">$45,000 MXN</p>
+                            <a href="https://wa.me/525500000000?text=Hola,%20busco%20información%20de%20la%20Moto%20Urbana%20250cc" target="_blank" class="btn btn-outline-primary btn-block">
+                                <i class="fa-brands fa-whatsapp"></i> Me interesa
+                            </a>
+                        </div>
+                    </div>
+                    <!-- Moto 2 -->
+                    <div class="card product-card">
+                        <div class="product-img">
+                            <img src="https://images.unsplash.com/photo-1613010772714-fe776aa8c7d6?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Motoneta">
+                        </div>
+                        <div class="product-info">
+                            <h4>Motoneta Ligera 150cc</h4>
+                            <p class="features">Modelo 2022 | 5,000 km | Automática</p>
+                            <p class="price">$22,000 MXN</p>
+                            <a href="https://wa.me/525500000000?text=Hola,%20busco%20información%20de%20la%20Motoneta%20Ligera" target="_blank" class="btn btn-outline-primary btn-block">
+                                <i class="fa-brands fa-whatsapp"></i> Me interesa
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sobre Nosotros -->
+        <section id="nosotros" class="section bg-light">
+            <div class="container layout-nosotros scroll-anim">
+                <div class="nosotros-img">
+                    <img src="https://images.unsplash.com/photo-1493238792000-8113da705763?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Mecánico trabajando en motor">
+                    <div class="experience-badge">
+                        <span class="number">15+</span>
+                        <span class="text">Años de<br>Experiencia</span>
+                    </div>
+                </div>
+                <div class="nosotros-content">
+                    <h2>Nuestra <span class="highlight-red">Historia</span></h2>
+                    <div class="separator-left"></div>
+                    <p class="lead">Fundada y dirigida por Jacinto Flores Durán, El Rayo nació con el propósito de ofrecer un servicio honesto y transparente.</p>
+                    <p>Sabemos lo difícil que puede ser encontrar un mecánico de confianza. Tras más de una década de trabajo duro, en El Rayo nos especializamos no solo en arreglar vehículos, sino en dar tranquilidad a nuestros clientes. Aquí no hay reparaciones engañosas: te explicamos qué necesita tu auto de forma clara.</p>
+                    <ul class="features-list">
+                        <li><i class="fa-solid fa-check-circle"></i> Trato directo y honesto.</li>
+                        <li><i class="fa-solid fa-check-circle"></i> Repuestos de la mejor calidad.</li>
+                        <li><i class="fa-solid fa-check-circle"></i> Precios justos y accesibles.</li>
+                        <li><i class="fa-solid fa-check-circle"></i> Amplia experiencia automotriz.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer / Contacto -->
+    <footer id="contacto" class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="#inicio" class="logo-footer">
+                    <i class="fa-solid fa-bolt logo-icon"></i>
+                    EL RAYO
+                </a>
+                <p>Tu taller de confianza y venta de vehículos selectos en Ciudad de México. Calidad y transparencia garantizada.</p>
+            </div>
+            <div class="footer-contact">
+                <h3>Contacto Rápido</h3>
+                <ul class="contact-list">
+                    <li><a href="https://wa.me/525500000000" target="_blank"><i class="fa-brands fa-whatsapp"></i> +52 (55) 0000-0000</a></li>
+                    <li><a href="tel:+525500000000"><i class="fa-solid fa-phone"></i> +52 (55) 0000-0000</a></li>
+                    <li><i class="fa-solid fa-envelope"></i> contacto@tallereselrayo.com.mx</li>
+                </ul>
+            </div>
+            <div class="footer-location">
+                <h3>Ubicación</h3>
+                <p><i class="fa-solid fa-location-dot"></i> Ciudad de México, CDMX.</p>
+                <div class="map-placeholder">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1m3!1d3762.6616089304975!2d-99.16781748255615!3d19.42702450000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85d1ff35f5bd1563%3A0x6c366f0e2de02ff7!2sEl%20%C3%81ngel%20de%20la%20Independencia!5e0!3m2!1ses-419!2smx!4v1700000000000!5m2!1ses-419!2smx" width="100%" height="150" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Taller El Rayo. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Botón Whatsapp Flotante -->
+    <a href="https://wa.me/525500000000?text=Hola,%20me%20gustaría%20visitar%20el%20taller." target="_blank" class="float-wa" aria-label="Chat por WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
